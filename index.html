@@ -5,50 +5,282 @@
 :root{--bg:#fff;--text:#222;--muted:#666;--line:#ddd;--soft:#f6f6f6;--link:#274d79}html[data-theme=dark]{--bg:#181818;--text:#eee;--muted:#b5b5b5;--line:#404040;--soft:#222;--link:#b1c9e6}*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--bg);font:16px/1.8 'Noto Sans KR',sans-serif;word-break:keep-all}html{scroll-padding-top:30px}a{color:var(--link);text-underline-offset:4px}button,input,select{font:inherit;color:inherit}button,summary{cursor:pointer}button{border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:7px 13px;font-size:14px}button:disabled{opacity:.5;cursor:wait}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:4px}[hidden]{display:none!important}.wrap{max-width:1080px;margin:auto;padding:0 32px}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:25px 0;border-bottom:1px solid var(--line)}.brand{font-weight:600;color:var(--text);text-decoration:none;font-size:18px}nav{display:flex;gap:24px;align-items:center;font-size:14px}nav a{color:var(--text);text-decoration:none}.theme{border:0;padding:0;color:var(--muted);display:none}.js .theme{display:block}.intro{padding:64px 0 48px;max-width:700px}h1{font-size:38px;font-weight:600;letter-spacing:-1.5px;margin:0 0 15px;line-height:1.4}.education{color:var(--muted);font-size:15px;margin:0 0 22px}.intro p:last-child{margin-bottom:0}.intro>p:not(.education){font-size:16px}.section-head{border-top:1px solid var(--line);padding-top:32px;display:flex;justify-content:space-between;align-items:baseline;gap:15px}.section-head h2{font-size:23px;font-weight:600;margin:0}.count{font-size:14px;color:var(--muted);margin:0}.toolbar{display:none;align-items:center;justify-content:space-between;gap:15px;margin:22px 0}.js .toolbar{display:flex}.filters{display:flex;gap:6px;flex-wrap:wrap}.filter{border-color:transparent;color:var(--muted);padding:5px 11px}.filter[aria-pressed=true]{color:var(--text);border-color:var(--line);background:var(--soft)}input,select{border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:9px 11px;min-width:0}#search{font-size:14px;width:220px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}.project{border:1px solid var(--line);padding:26px;border-radius:5px;min-width:0}.card-top{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:13px;color:var(--muted)}.project h3{font-size:20px;font-weight:600;letter-spacing:-.5px;line-height:1.5;margin:14px 0 10px}.project p{font-size:15px;color:var(--muted);margin:0 0 16px}.tags{display:flex;gap:7px 12px;flex-wrap:wrap;color:var(--muted);font-size:12px}.tags span{padding:0}details{border-top:1px solid var(--line);margin-top:20px;padding-top:12px}summary{font-size:14px}details p{margin:12px 0 0!important}.photo-slot{margin:-26px -26px 24px}.photo-slot img{display:block;width:100%;max-height:360px;object-fit:contain;background:var(--soft);border-radius:4px 4px 0 0}.empty{padding:40px 0;color:var(--muted);text-align:center}.contact{border-top:1px solid var(--line);margin-top:48px;padding:30px 0 40px}.contact h2{font-size:20px;margin:0 0 8px;font-weight:600}.contact a{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);padding:20px 0 30px;font-size:13px;color:var(--muted)}.footer-inner{display:flex;justify-content:space-between;align-items:center}.text-button{border:0;padding:0;background:none;color:var(--muted);font-size:13px}.only-js{display:none}.js .only-js{display:block}.skip{position:fixed;top:-100px;background:var(--bg);padding:12px;z-index:100}.skip:focus{top:0}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}dialog{width:min(660px,calc(100% - 28px));max-height:90vh;padding:28px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text)}dialog::backdrop{background:#0007}.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:20px}.dialog-head h2{font-size:22px;margin:0}.dialog-head button{border:0}.note{font-size:14px;color:var(--muted)}fieldset{border:0;padding:0;margin:0;min-width:0}form label,.edit-fields label{display:flex;flex-direction:column;gap:5px;font-size:14px;margin:14px 0}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.primary{background:var(--text);color:var(--bg);border-color:var(--text)}#admin-status{font-size:14px;min-height:25px;margin:16px 0 0;white-space:pre-line}#admin-status[data-error=true]{color:#ba3232}html[data-theme=dark] #admin-status[data-error=true]{color:#ffacac}.edit-fields{border-top:1px solid var(--line);margin-top:24px;padding-top:16px}.edit-fields h3{font-size:17px;margin:0}.preview-photo{max-width:100%;max-height:220px;object-fit:contain;display:block;margin-top:14px}.session{margin:14px 0;font-size:14px}.connection-help ol{padding-left:22px;font-size:14px}.connection-help a{overflow-wrap:anywhere}.notice{font-size:13px;color:var(--muted);margin-top:12px}input[type=file]{width:100%;font-size:14px}.draft-note{font-size:13px;color:var(--muted);margin:12px 0 0}.edit-fields select{width:100%}
 @media(max-width:700px){.wrap{padding:0 20px}.nav{padding:20px 0}nav{gap:14px}.brand{font-size:16px}.intro{padding:42px 0 34px}h1{font-size:32px}.grid{grid-template-columns:1fr}.toolbar{align-items:stretch;flex-direction:column}#search{width:100%}.project{padding:22px}.photo-slot{margin:-22px -22px 20px}.section-head h2{font-size:21px}.count{font-size:12px}.filters{gap:2px}.filter{padding:5px 9px}.two-col{grid-template-columns:1fr;gap:0}dialog{padding:22px}.education{font-size:14px}}
 textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:10px;width:100%;resize:vertical}dialog{width:min(900px,calc(100% - 24px))}.editor-row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.editor-panel{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.project-media img,.project-media video{width:100%;max-height:420px;object-fit:contain}.project-media model-viewer{width:100%;height:360px;background:var(--soft)}.project-media figure{margin:14px 0}.project-media figcaption{font-size:13px;color:var(--muted)}.project p{white-space:pre-line}.motion-fade{animation:fade-in .7s ease both}.motion-slide{animation:slide-in .7s ease both}@keyframes fade-in{from{opacity:0}to{opacity:1}}@keyframes slide-in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.motion-fade,.motion-slide{animation:none}} 
-</style><style id="editorial-theme">/* Editorial by HTML5 UP / AJ, CC BY 3.0. Adapted header and article grid for geolmooklee. *//* Header */
-.nav {
-  display: -moz-flex;
-  display: -webkit-flex;
-  display: -ms-flex;
-  display: flex;
-  border-bottom: solid 5px var(--accent);
-  padding: 6em 0 1em 0;
-  position: relative; }
-  .nav > * {
-    -moz-flex: 1;
-    -webkit-flex: 1;
-    -ms-flex: 1;
-    flex: 1;
-    margin-bottom: 0; }
-  .nav .logo {
-    border-bottom: 0;
-    color: inherit;
-    font-family: "Roboto Slab", serif;
-    font-size: 1.125em; }
-  .nav .icons {
-    text-align: right; }
-  @media screen and (max-width: 1680px) {
-    .nav {
-      padding-top: 5em; } }
-  @media screen and (max-width: 736px) {
-    .nav {
-      padding-top: 6.5em; }
-      .nav .logo {
-        font-size: 1.25em;
-        margin: 0; }
-      .nav .icons {
-        height: 5em;
-        line-height: 5em;
-        position: absolute;
-        right: -0.5em;
-        top: 0; } }
+</style><style id="phantom-theme">/* Phantom by HTML5 UP / AJ. CC BY 3.0 https://html5up.net/license
+Adaptation: Korean type, editable content, native project/menu dialogs, local media and GitHub publishing. Original tile styles retained below. */
+/* Tiles */
+
+	.tiles {
+		display: -moz-flex;
+		display: -webkit-flex;
+		display: -ms-flex;
+		display: flex;
+		-moz-flex-wrap: wrap;
+		-webkit-flex-wrap: wrap;
+		-ms-flex-wrap: wrap;
+		flex-wrap: wrap;
+		position: relative;
+		margin: -2.5em 0 0 -2.5em;
+	}
+
+		.tiles article {
+			-moz-transition: -moz-transform 0.5s ease, opacity 0.5s ease;
+			-webkit-transition: -webkit-transform 0.5s ease, opacity 0.5s ease;
+			-ms-transition: -ms-transform 0.5s ease, opacity 0.5s ease;
+			transition: transform 0.5s ease, opacity 0.5s ease;
+			position: relative;
+			width: calc(33.33333% - 2.5em);
+			margin: 2.5em 0 0 2.5em;
+		}
+
+			.tiles article > .photo-slot {
+				-moz-transition: -moz-transform 0.5s ease;
+				-webkit-transition: -webkit-transform 0.5s ease;
+				-ms-transition: -ms-transform 0.5s ease;
+				transition: transform 0.5s ease;
+				position: relative;
+				display: block;
+				width: 100%;
+				border-radius: 4px;
+				overflow: hidden;
+			}
+
+				.tiles article > .photo-slot img {
+					display: block;
+					width: 100%;
+				}
+
+				.tiles article > .photo-slot:before {
+					pointer-events: none;
+					-moz-transition: background-color 0.5s ease, opacity 0.5s ease;
+					-webkit-transition: background-color 0.5s ease, opacity 0.5s ease;
+					-ms-transition: background-color 0.5s ease, opacity 0.5s ease;
+					transition: background-color 0.5s ease, opacity 0.5s ease;
+					content: '';
+					display: block;
+					position: absolute;
+					top: 0;
+					left: 0;
+					width: 100%;
+					height: 100%;
+					opacity: 1.0;
+					z-index: 1;
+					opacity: 0.8;
+				}
+
+				.tiles article > .photo-slot:after {
+					pointer-events: none;
+					-moz-transition: opacity 0.5s ease;
+					-webkit-transition: opacity 0.5s ease;
+					-ms-transition: opacity 0.5s ease;
+					transition: opacity 0.5s ease;
+					content: '';
+					display: block;
+					position: absolute;
+					top: 0;
+					left: 0;
+					width: 100%;
+					height: 100%;
+					background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cstyle%3Eline %7B stroke-width: 0.25px%3B stroke: %23ffffff%3B %7D%3C/style%3E%3Cline x1='0' y1='0' x2='100' y2='100' /%3E%3Cline x1='100' y1='0' x2='0' y2='100' /%3E%3C/svg%3E");
+					background-position: center;
+					background-repeat: no-repeat;
+					background-size: 100% 100%;
+					opacity: 0.25;
+					z-index: 2;
+				}
+
+			.tiles article > .tile-open {
+				display: -moz-flex;
+				display: -webkit-flex;
+				display: -ms-flex;
+				display: flex;
+				-moz-flex-direction: column;
+				-webkit-flex-direction: column;
+				-ms-flex-direction: column;
+				flex-direction: column;
+				-moz-align-items: center;
+				-webkit-align-items: center;
+				-ms-align-items: center;
+				align-items: center;
+				-moz-justify-content: center;
+				-webkit-justify-content: center;
+				-ms-justify-content: center;
+				justify-content: center;
+				-moz-transition: background-color 0.5s ease, -moz-transform 0.5s ease;
+				-webkit-transition: background-color 0.5s ease, -webkit-transform 0.5s ease;
+				-ms-transition: background-color 0.5s ease, -ms-transform 0.5s ease;
+				transition: background-color 0.5s ease, transform 0.5s ease;
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				padding: 1em;
+				border-radius: 4px;
+				border-bottom: 0;
+				color: #ffffff;
+				text-align: center;
+				text-decoration: none;
+				z-index: 3;
+			}
+
+				.tiles article > .tile-open > :last-child {
+					margin: 0;
+				}
+
+				.tiles article > .tile-open:hover {
+					color: #ffffff !important;
+				}
+
+				.tiles article > .tile-open .tile-title {
+					margin: 0;
+				}
+
+				.tiles article > .tile-open .content {
+					-moz-transition: max-height 0.5s ease, opacity 0.5s ease;
+					-webkit-transition: max-height 0.5s ease, opacity 0.5s ease;
+					-ms-transition: max-height 0.5s ease, opacity 0.5s ease;
+					transition: max-height 0.5s ease, opacity 0.5s ease;
+					width: 100%;
+					max-height: 0;
+					line-height: 1.5;
+					margin-top: 0.35em;
+					opacity: 0;
+				}
+
+					.tiles article > .tile-open .content > :last-child {
+						margin-bottom: 0;
+					}
+
+			.tiles article.style1 > .photo-slot:before {
+				background-color: #f2849e;
+			}
+
+			.tiles article.style2 > .photo-slot:before {
+				background-color: #7ecaf6;
+			}
+
+			.tiles article.style3 > .photo-slot:before {
+				background-color: #7bd0c1;
+			}
+
+			.tiles article.style4 > .photo-slot:before {
+				background-color: #c75b9b;
+			}
+
+			.tiles article.style5 > .photo-slot:before {
+				background-color: #ae85ca;
+			}
+
+			.tiles article.style6 > .photo-slot:before {
+				background-color: #8499e7;
+			}
+
+			body:not(.is-touch) .tiles article:hover > .photo-slot {
+				-moz-transform: scale(1.1);
+				-webkit-transform: scale(1.1);
+				-ms-transform: scale(1.1);
+				transform: scale(1.1);
+			}
+
+				body:not(.is-touch) .tiles article:hover > .photo-slot:before {
+					background-color: #333333;
+					opacity: 0.35;
+				}
+
+				body:not(.is-touch) .tiles article:hover > .photo-slot:after {
+					opacity: 0;
+				}
+
+			body:not(.is-touch) .tiles article:hover .content {
+				max-height: 15em;
+				opacity: 1;
+			}
+
+		* + .tiles {
+			margin-top: 2em;
+		}
+
+		body.is-preload .tiles article {
+			-moz-transform: scale(0.9);
+			-webkit-transform: scale(0.9);
+			-ms-transform: scale(0.9);
+			transform: scale(0.9);
+			opacity: 0;
+		}
+
+		body.is-touch .tiles article .content {
+			max-height: 15em;
+			opacity: 1;
+		}
+
+		@media screen and (max-width: 1280px) {
+
+			.tiles {
+				margin: -1.25em 0 0 -1.25em;
+			}
+
+				.tiles article {
+					width: calc(33.33333% - 1.25em);
+					margin: 1.25em 0 0 1.25em;
+				}
+
+		}
+
+		@media screen and (max-width: 980px) {
+
+			.tiles {
+				margin: -2.5em 0 0 -2.5em;
+			}
+
+				.tiles article {
+					width: calc(50% - 2.5em);
+					margin: 2.5em 0 0 2.5em;
+				}
+
+		}
+
+		@media screen and (max-width: 736px) {
+
+			.tiles {
+				margin: -1.25em 0 0 -1.25em;
+			}
+
+				.tiles article {
+					width: calc(50% - 1.25em);
+					margin: 1.25em 0 0 1.25em;
+				}
+
+					.tiles article:hover > .photo-slot {
+						-moz-transform: scale(1.0);
+						-webkit-transform: scale(1.0);
+						-ms-transform: scale(1.0);
+						transform: scale(1.0);
+					}
+
+		}
+
+		@media screen and (max-width: 480px) {
+
+			.tiles {
+				margin: 0;
+			}
+
+				.tiles article {
+					width: 100%;
+					margin: 1.25em 0 0 0;
+				}
+
+		}
 
 
-:root{--accent:#d95050;--link:var(--accent);--text:#3d4449;--muted:#6e777c;--line:#d9dfe2;--soft:#f5f6f7}html[data-theme=dark]{--text:#e9edef;--muted:#abb4ba;--line:#40484c;--soft:#23282b;--bg:#1a1e20}.wrap{max-width:1240px;padding:0 64px}.nav{padding:48px 0 20px;align-items:center;justify-content:space-between}.nav>*{flex:initial}.brand{font:600 23px/1.5 Georgia,'Noto Sans KR',serif;letter-spacing:-.7px}.nav nav{justify-content:flex-end}.intro{max-width:none;padding:84px 0 68px}.intro h1{font-size:60px;line-height:1.2;letter-spacing:-3px;margin-bottom:26px}.intro .education{font-size:14px;letter-spacing:.4px}.intro>p:last-child{font-size:18px;max-width:640px;line-height:1.9}.section-head{padding-top:38px;border-top:2px solid var(--line)}.section-head h2{font-size:25px;border-bottom:3px solid var(--accent);padding-bottom:12px}.toolbar{margin:30px 0 40px}.filter{border-radius:0}.filter[aria-pressed=true]{background:transparent;border-color:transparent;border-bottom:2px solid var(--accent);color:var(--accent)}.grid{gap:0 64px;margin:0}.grid article{position:relative;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:36px 0 40px;margin:0;min-width:0}.grid article h3{font-size:23px;line-height:1.55;margin:20px 0 15px;letter-spacing:-.7px}.grid article p{font-size:15px;line-height:1.9}.card-top{font-size:12px;letter-spacing:.2px}.card-top>span:first-child{color:var(--accent);font-weight:600}.tags{font-size:12px;gap:6px 16px}.grid article details{border-top:0;padding-top:0;margin-top:26px}.grid article summary{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:6px 20px;border-radius:3px;font-size:12px;font-weight:600}.grid article details[open] summary{margin-bottom:10px}.grid article details p{color:var(--text)}.photo-slot{margin:0 0 24px}.photo-slot img{border-radius:4px;max-height:360px}.contact{margin-top:54px;padding:36px 0 44px}.contact h2{border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:10px;margin-bottom:20px}.footer-inner{gap:16px;flex-wrap:wrap}.template-credit{font-size:11px;color:var(--muted)}.template-credit a{color:inherit}.primary{background:var(--accent);border-color:var(--accent);color:white}dialog{box-shadow:0 24px 100px #0003}html[data-layout=list] .grid{grid-template-columns:1fr}html[data-layout=list] .grid article{max-width:900px}html[data-layout=list] .photo-slot img{max-height:480px}
-@media(max-width:760px){.wrap{padding:0 24px}.nav{padding:26px 0 17px}.nav nav{gap:15px}.brand{font-size:19px}.intro{padding:50px 0 44px}.intro h1{font-size:42px;letter-spacing:-2px}.intro>p:last-child{font-size:16px}.grid{grid-template-columns:1fr}.grid article{padding:28px 0 32px}.grid article h3{font-size:21px}.photo-slot{margin:0 0 20px}.toolbar{margin:24px 0 12px}.nav .theme{font-size:12px}.section-head{padding-top:28px}.section-head h2{font-size:22px}}
-</style></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="wrap"><div class="nav"><a href="#" class="brand">geolmooklee</a><nav aria-label="주 메뉴"><a href="#projects">프로젝트</a><a href="#contact">연락처</a><button class="theme" type="button">다크 모드</button></nav></div></header>
-<main id="main" class="wrap"><section class="intro"><h1>이걸묵</h1><p class="education">부산과학고등학교 졸업 · KAIST 입학</p><p>기계 설계, 로봇 제작, 프로그래밍에 관심이 있습니다.<br>진행한 프로젝트와 실험을 정리했습니다.</p></section><section id="projects" aria-labelledby="projects-title"><div class="section-head"><h2 id="projects-title">프로젝트</h2><p id="count" class="count" role="status" aria-live="polite">전체 24개</p></div><div class="toolbar"><div class="filters" role="group" aria-label="프로젝트 분야"><button class="filter" data-filter="전체" aria-pressed="true">전체</button><button class="filter" data-filter="연구" aria-pressed="false">연구</button><button class="filter" data-filter="로봇" aria-pressed="false">로봇</button><button class="filter" data-filter="소프트웨어" aria-pressed="false">소프트웨어</button><button class="filter" data-filter="메이킹" aria-pressed="false">메이킹</button></div><label><span class="sr-only">프로젝트 검색</span><input id="search" type="search" placeholder="프로젝트 검색"></label></div><div class="grid"><article id="project-0" class="project" data-project="p0" data-category="연구"><div class="photo-slot" data-photo="p0" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">실험·제작</span></div><h3>LHP 무전력 냉각장치</h3><p>모세관 현상과 온도 반응형 하이드로젤을 결합한 LHP 냉각장치.</p><div class="tags"><span>열전달</span><span>LHP</span><span>PNIPAM</span></div><details><summary>자세히 보기</summary><p>구리 스크린 Wick과 물을 작동 유체로 사용한 루프 히트 파이프를 제작했습니다. PNIPAM 하이드로젤 밸브의 유무에 따른 온도 응답을 비교하고, 병렬 증발기와 수평 설치 조건을 탐구했습니다. </p></details></article><article id="project-1" class="project" data-project="p1" data-category="연구"><div class="photo-slot" data-photo="p1" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">실험·제작</span></div><h3>부유식 TENG 파력발전</h3><p>부표의 상하 운동을 회전 운동으로 바꾸는 마찰전기 발전 시스템.</p><div class="tags"><span>TENG</span><span>기구 설계</span><span>에너지</span></div><details><summary>자세히 보기</summary><p>부유식 구조의 상하 운동을 캠과 기어로 변환하고, 마찰전기 발전기(TENG)를 결합하는 구조를 연구했습니다. PTFE·알루미늄 슬라이딩 구조와 캡슐형 구조를 실험하며 정류와 축전의 어려움을 확인했습니다. 산소 공급과 미세플라스틱 처리로의 확장은 후속 응용 아이디어입니다.</p></details></article><article id="project-2" class="project" data-project="p2" data-category="로봇"><div class="photo-slot" data-photo="p2" hidden></div><div class="card-top"><span class="category">로봇</span><span class="state">보행 구현</span></div><h3>Stanford Pupper 사족보행 로봇</h3><p>직접 조립하고 보정한 Stanford Pupper 기반 사족보행 로봇.</p><div class="tags"><span>Raspberry Pi</span><span>서보 제어</span><span>3D 프린팅</span></div><details><summary>자세히 보기</summary><p>Stanford Pupper 기반으로 몸체와 다리를 제작하고 12개 서보를 연결했습니다. 중립 자세와 다리별 오프셋을 보정해 바닥에서 연속 보행을 구현했습니다. 전원 안정성, 자세 균형, 보폭을 조정하고 휴대폰 원격 제어로 확장을 진행했습니다.</p></details></article><article id="project-3" class="project" data-project="p3" data-category="연구"><div class="photo-slot" data-photo="p3" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">데이터 분석</span></div><h3>중력 관측과 너울 판정</h3><p>중력 관측 자료와 파랑 특성 분석으로 탐구한 너울성 파도.</p><div class="tags"><span>CG-5</span><span>FFT</span><span>분류 모델</span></div><details><summary>자세히 보기</summary><p>지오아이시티 프로젝트에서 중력계 관측과 조석 보정을 다뤘습니다. 파랑 모델의 주파수 분석으로 유의파고·평균파고·파주기를 구하고, 이 특성을 활용한 분류 모델과 외부 NDBC 자료를 검토했습니다.</p></details></article><article id="project-4" class="project" data-project="p4" data-category="소프트웨어"><div class="photo-slot" data-photo="p4" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">시스템 제안</span></div><h3>야생동물 로드킬 예방</h3><p>도로 위 야생동물을 감지하고 운전자에게 미리 알리는 시스템.</p><div class="tags"><span>YOLO</span><span>컴퓨터 비전</span><span>교통 안전</span></div><details><summary>자세히 보기</summary><p>파주시 제안 프로젝트로 카메라 기반 야생동물 탐지와 경보 구성을 설계했습니다. AI Hub의 동물 데이터와 YOLOv8을 검토하고 FastAPI·Streamlit 기반 구현을 다뤘습니다. 도로 속도와 반응거리를 고려해 카메라 배치와 경보 시점을 구상했습니다.</p></details></article><article id="project-5" class="project" data-project="p5" data-category="소프트웨어"><div class="photo-slot" data-photo="p5" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">앱 개발</span></div><h3>여울 뮤직</h3><p>검색과 추천, 재생목록 연동을 다루는 Android 음악 앱.</p><div class="tags"><span>Android</span><span>검색 UX</span><span>계정 연동</span></div><details><summary>자세히 보기</summary><p>음악 탐색 경험을 개선하는 Android 앱을 개발했습니다. 추천 목록의 상시 표시, 같은 곡의 중복 노출 개선, 계정 및 재생목록 연동, 연관 검색어 기능을 다뤘습니다.</p></details></article><article id="project-6" class="project" data-project="p6" data-category="로봇"><div class="photo-slot" data-photo="p6" hidden></div><div class="card-top"><span class="category">로봇</span><span class="state">설계·학습 준비</span></div><h3>강화학습 로봇 설계</h3><p>직접 설계한 기구를 시뮬레이션과 강화학습으로 연결하는 탐구.</p><div class="tags"><span>Fusion</span><span>기구 설계</span><span>강화학습</span></div><details><summary>자세히 보기</summary><p>서보와 링크를 배치한 구조를 Fusion에서 설계하고, 시뮬레이션에 사용할 구성요소 분리와 모델 준비를 검토했습니다. 외부 전원을 사용하는 조건으로 설계를 진행했으며, 학습을 위한 모델 구성 단계의 프로젝트입니다.</p></details></article><article id="project-7" class="project" data-project="p7" data-category="메이킹"><div class="photo-slot" data-photo="p7" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">제작·제어</span></div><h3>자동 간식 발사기</h3><p>버튼 한 번으로 각도 조절과 장전, 발사를 이어가는 장치.</p><div class="tags"><span>ESP32</span><span>모터 제어</span><span>자동화</span></div><details><summary>자세히 보기</summary><p>프로파일 프레임과 슬라이더, 힌지 구조로 장치를 구성했습니다. ESP32에서 모터·서보·리드 스위치를 제어하며 각도 조절, 장전, 트리거 동작을 순서대로 수행하도록 설계했습니다.</p></details></article><article id="project-8" class="project" data-project="p8" data-category="연구"><div class="photo-slot" data-photo="p8" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">설계·실험</span></div><h3>세차운동으로 회전관성 측정</h3><p>자이로스코프의 움직임을 물체의 회전관성 측정에 활용.</p><div class="tags"><span>자이로스코프</span><span>회전역학</span><span>CAD</span></div><details><summary>자세히 보기</summary><p>자전각속도와 세차운동의 관계를 이용하면 복잡한 물체의 회전관성도 구할 수 있다는 생각에서 시작했습니다. 자이로스코프 장치를 직접 설계하고 제작해, 배운 물리 개념을 측정 장치로 연결했습니다.</p></details></article><article id="project-9" class="project" data-project="p9" data-category="메이킹"><div class="photo-slot" data-photo="p9" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">시연 구상</span></div><h3>EEG 집중도 시각화</h3><p>집중도 신호를 화면 속 구체의 변화로 표현하는 EEG 데모.</p><div class="tags"><span>EEG</span><span>센서</span><span>시각화</span></div><details><summary>자세히 보기</summary><p>보유한 EEG와 MPU 장비를 활용해 생체 신호를 시각화하는 OpenLab 시연을 구상했습니다. 집중도에 따라 구체의 형태가 변하는 인터랙션을 목표로 했습니다.</p></details></article><article id="project-10" class="project" data-project="p10" data-category="메이킹"><div class="photo-slot" data-photo="p10" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">시연 준비</span></div><h3>오실로스코프 드로잉</h3><p>소리를 화면의 움직임으로 연결하는 오실로스코프 시연.</p><div class="tags"><span>오실로스코프</span><span>신호</span><span>OpenLab</span></div><details><summary>자세히 보기</summary><p>노트북의 오디오 출력을 오실로스코프와 연결하는 시연을 준비했습니다. 전기 신호가 눈에 보이는 형태가 되는 과정을 전달하는 포스터와 데모를 기획했습니다.</p></details></article><article id="project-11" class="project" data-project="p11" data-category="메이킹"><div class="photo-slot" data-photo="p11" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">영상 프로젝트</span></div><h3>기숙사 근접 경보기</h3><p>기숙사 생활을 소재로 제작한 DIY 근접 경보기 소개 영상.</p><div class="tags"><span>센서</span><span>DIY</span><span>영어 UCC</span></div><details><summary>자세히 보기</summary><p>기숙사 생활을 소개하는 영어 UCC에서 DIY 근접 경보기를 주제로 삼았습니다. 짧은 영상에 제작 과정과 사용 맥락을 담고, 영어 자막과 내레이션 구성을 준비했습니다.</p></details></article><article id="project-12" class="project" data-project="p12" data-category="소프트웨어"><div class="photo-slot" data-photo="p12" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">구축·운영</span></div><h3>클라우드 마인크래프트 서버</h3><p>개인 PC를 켜두지 않고 함께 즐길 수 있는 서버 환경.</p><div class="tags"><span>Oracle Cloud</span><span>Linux</span><span>Paper</span></div><details><summary>자세히 보기</summary><p>Ubuntu 클라우드 환경에서 Paper 서버를 구축하고 기존 월드를 이전했습니다. 서버 운영 설정과 월드 관리, 복구 작업을 다루며 지속적으로 접속할 수 있는 환경을 구성했습니다.</p></details></article><article id="project-13" class="project" data-project="p13" data-category="소프트웨어"><div class="photo-slot" data-photo="p13" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">도구 활용</span></div><h3>Geo Sleuth 위치 추정</h3><p>사진의 단서를 이용하는 Geo Sleuth 기반 위치 탐색 실험.</p><div class="tags"><span>Geo Sleuth</span><span>이미지</span><span>위치 추정</span></div><details><summary>자세히 보기</summary><p>Geo Sleuth를 설치·활용해 사진 기반 위치 탐색을 실험했습니다. 입력 사진을 교체하는 사용 흐름과 위치를 추정하는 원리에 관심을 두고 탐구했습니다.</p></details></article><article id="project-14" class="project" data-project="p14" data-category="소프트웨어"><div class="photo-slot" data-photo="p14" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">모델 실험</span></div><h3>민원 자동 분류</h3><p>짧은 민원 문장을 교통·안전·복지 등의 분야로 분류.</p><div class="tags"><span>Python</span><span>TF-IDF</span><span>자연어 처리</span></div><details><summary>자세히 보기</summary><p>소규모 예시 문장을 기반으로 TF-IDF와 로지스틱 회귀를 활용한 민원 분류를 실험했습니다. 텍스트를 수치 특성으로 바꾸고 범주를 예측하는 흐름을 구현하는 데 초점을 두었습니다.</p></details></article><article id="project-15" class="project" data-project="p15" data-category="메이킹"><div class="photo-slot" data-photo="p15" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">설계 검토</span></div><h3>태블릿 디스플레이 재활용</h3><p>사용하던 디스플레이를 외부 모니터로 바꾸는 방법 탐색.</p><div class="tags"><span>HDMI</span><span>MIPI</span><span>디스플레이</span></div><details><summary>자세히 보기</summary><p>태블릿 패널과 호환되는 컨트롤러를 찾고, HDMI–MIPI 변환 보드와 공개 PCB 설계를 검토했습니다. 부품 호환성과 제작 비용을 비교한 설계 탐색 프로젝트입니다.</p></details></article><article id="project-16" class="project" data-project="p16" data-category="메이킹"><div class="photo-slot" data-photo="p16" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">아이디어·검토</span></div><h3>킥보드 전동화</h3><p>캠퍼스 이동을 위한 탈부착식 후륜 전동화 구상.</p><div class="tags"><span>허브모터</span><span>배터리</span><span>기계 설계</span></div><details><summary>자세히 보기</summary><p>기존 킥보드에 허브모터를 적용하는 방법을 검토했습니다. 배터리, 장착 구조와 금속 가공 비용을 비교하고, 직접 제작과 완제품 구매의 현실성을 함께 살펴봤습니다.</p></details></article><article id="project-17" class="project" data-project="p17" data-category="메이킹"><div class="photo-slot" data-photo="p17" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">아이디어·검토</span></div><h3>대중교통 정보 키링</h3><p>자주 이용하는 버스와 지하철 도착 정보를 작은 화면에.</p><div class="tags"><span>ESP</span><span>OLED</span><span>교통 API</span></div><details><summary>자세히 보기</summary><p>ESP와 OLED를 이용해 자주 가는 동선의 대중교통 도착 정보를 표시하는 키링을 구상했습니다. 지역 교통 API와 휴대폰 핫스팟, iPhone 사용 환경에서의 연결 방법을 검토했습니다.</p></details></article><article id="project-18" class="project" data-project="p18" data-category="메이킹"><div class="photo-slot" data-photo="p18" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">제어 탐구</span></div><h3>3D 프린터 스텝모터 연주</h3><p>프린터 모터의 움직임과 소리를 연결하는 실험.</p><div class="tags"><span>G-code</span><span>스텝모터</span><span>3D 프린터</span></div><details><summary>자세히 보기</summary><p>LUGO 프린터에서 스텝모터 구동음을 활용하는 방법을 탐색했습니다. 모터 움직임을 소리로 바라보며 G-code 기반 제어의 다른 활용 가능성을 살펴봤습니다.</p></details></article><article id="project-19" class="project" data-project="p19" data-category="메이킹"><div class="photo-slot" data-photo="p19" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">실험·멘토링</span></div><h3>전자기 실험 멘토링</h3><p>전자기 장치의 동작을 살펴보고 실험 경험을 나누는 활동.</p><div class="tags"><span>전자기학</span><span>측정</span><span>멘토링</span></div><details><summary>자세히 보기</summary><p>전자기 발사 실험 장치와 관련한 멘토링 자료를 준비했습니다. 회로 소자의 문제를 관찰하고 측정 과정의 중요성을 설명하는 활동을 진행했습니다.</p></details></article><article id="project-20" class="project" data-project="p20" data-category="연구"><div class="photo-slot" data-photo="p20" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">비교 실험</span></div><h3>사과 갈변 조건 비교</h3><p>산도·온도·농도에 따라 달라지는 효소적 갈변 관찰.</p><div class="tags"><span>화학</span><span>효소</span><span>비교 실험</span></div><details><summary>자세히 보기</summary><p>구연산, 높은 온도, 35°C 조건, 희석한 사과즙과 대조군을 구성했습니다. 조건별 갈변의 차이를 비교하며 효소 활성과 산도, 온도의 관계를 탐구했습니다.</p></details></article><article id="project-21" class="project" data-project="p21" data-category="메이킹"><div class="photo-slot" data-photo="p21" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">사진전 활동</span></div><h3>Art Science Inquiry 사진전</h3><p>관찰한 장면을 사진으로 기록하며 연결한 과학과 예술.</p><div class="tags"><span>사진</span><span>관찰</span><span>전시</span></div><details><summary>자세히 보기</summary><p>Art Science Inquiry 사진전 활동을 통해 장면을 관찰하고 기록하는 경험을 쌓았습니다. 제작과 실험뿐 아니라 이미지로 생각을 전달하는 작업에도 관심을 두고 있습니다.</p></details></article><article id="project-22" class="project" data-project="p22" data-category="메이킹"><div class="photo-slot" data-photo="p22" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">기록·기사</span></div><h3>Vision BSS · 과학 소통</h3><p>학교 안의 과학과 사람을 이야기로 전하는 영자신문 활동.</p><div class="tags"><span>영자신문</span><span>인터뷰</span><span>Ocean ICT</span></div><details><summary>자세히 보기</summary><p>영자신문부 Vision BSS에서 Ocean ICT Festival 기사와 사감 인터뷰 등을 다뤘습니다. 활동과 사람의 이야기를 독자에게 전달하는 글을 작성했습니다.</p></details></article><article id="project-23" class="project" data-project="p23" data-category="연구"><div class="photo-slot" data-photo="p23" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">탐구 활동</span></div><h3>야생식물 관찰과 종자</h3><p>학교 주변 식물을 관찰하고 종자 보전의 의미를 탐색.</p><div class="tags"><span>생태</span><span>사진 기록</span><span>종자 보전</span></div><details><summary>자세히 보기</summary><p>학교 주변 야생식물의 특징을 사진과 관찰로 기록했습니다. 식물의 이름과 생태적 특징, 채종과 시드볼트 종자 기탁의 의미를 탐구했습니다.</p></details></article></div><p class="empty" hidden>검색 결과가 없습니다.</p></section><section class="contact" id="contact"><h2>연락처</h2><a href="mailto:turtlemoogi@gmail.com">turtlemoogi@gmail.com</a></section></main><footer class="wrap"><div class="footer-inner"><span>geolmooklee</span><span class="template-credit">Design adapted from <a href="https://html5up.net/editorial">Editorial · HTML5 UP</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span><button id="open-admin" class="text-button only-js">관리</button></div></footer>
-<dialog id="admin-dialog" aria-labelledby="admin-title"><div class="dialog-head"><h2 id="admin-title">사이트 편집</h2><button id="close-admin" aria-label="관리 창 닫기">닫기</button></div><p class="note">글과 사진, 영상, 3D 모델을 수정합니다. 편집에는 AI를 사용하지 않습니다. 사진이 없는 프로젝트에는 빈 이미지 영역이 표시되지 않습니다.</p>
+:root{--accent:#f2849e;--link:var(--accent);--text:#585858;--muted:#777;--line:#ddd}.wrap{max-width:1216px;padding:0 48px}.nav{border:0;padding:70px 0 0;align-items:center}.brand{font-size:19px;letter-spacing:4px;text-transform:uppercase;font-weight:800}.nav nav>a{display:none}.nav nav{gap:24px}.menu-toggle{border:0;padding:8px 0;font-weight:700;letter-spacing:2px}.intro{padding:55px 0 38px;max-width:950px}.intro h1{font-size:46px;letter-spacing:-2px;line-height:1.35;font-weight:700}.intro p{line-height:1.9}.section-head{border:0;padding-top:10px}.section-head h2{font-size:15px;letter-spacing:4px;text-transform:uppercase}.toolbar{margin:24px 0 36px}.filter[aria-pressed=true]{border-color:var(--accent);color:var(--text);background:transparent}.grid.tiles{display:flex;gap:0}.grid.tiles article{border:0;padding:0;border-radius:4px;aspect-ratio:1/1;overflow:visible}.grid.tiles article>.card-top,.grid.tiles article>h3,.grid.tiles article>p,.grid.tiles article>.tags,.grid.tiles article>details{display:none}.grid.tiles article>.photo-slot{height:100%;margin:0;background:#555}.grid.tiles article>.photo-slot img{width:100%;height:100%;max-height:none;object-fit:cover;background:transparent}.tiles article>.tile-open{background:transparent;border:0;white-space:normal;font-family:inherit;cursor:pointer;font-size:15px;line-height:1.65}.tile-title{display:block;font-size:21px;font-weight:700;line-height:1.55;letter-spacing:.3px;max-width:95%}.tiles article>.tile-open .content{font-size:13px}.tiles article:focus-within>.photo-slot{transform:scale(1.06)}.tiles article:focus-within .content{opacity:1;max-height:15em}.tiles article>.tile-open:focus-visible{outline:3px solid var(--text);outline-offset:7px}.contact{margin-top:70px;padding:48px 0;border-top:1px solid var(--line)}.contact h2{font-size:17px;letter-spacing:3px}.footer-inner{flex-wrap:wrap;gap:20px}.template-credit{font-size:11px}.template-credit a{color:var(--muted)}.primary{background:var(--accent);border-color:var(--accent);color:#222}#project-detail-dialog{width:min(980px,calc(100% - 28px));padding:40px;border:0;border-radius:0;max-height:92vh}#project-detail-title{font-size:23px}.project-detail{padding-top:28px}.project-detail>h3{display:none}.project-detail>.photo-slot{margin:0 0 28px}.project-detail>.photo-slot img{max-height:520px;object-fit:contain}.project-detail>.card-top{margin-bottom:18px}.project-detail>p{font-size:18px;line-height:1.9;white-space:pre-line}.project-detail details{border:0}.project-detail details summary{display:none}.project-detail details p{white-space:pre-line;font-size:16px;line-height:2}.project-detail .project-media{margin-top:28px}#phantom-menu{position:fixed;inset:0 0 0 auto;width:340px;height:100dvh;max-height:none;margin:0;border:0;border-radius:0;background:#585858;color:white;padding:36px;transform:none}#phantom-menu h2{font-size:18px;letter-spacing:3px}#phantom-menu a,#phantom-menu #menu-edit{display:block;width:100%;text-align:left;color:white;padding:20px 0;border:0;border-bottom:1px solid #ffffff33;text-decoration:none;background:none}#phantom-menu .dialog-head button{color:white;background:none}html[data-layout=list] .grid.tiles article{width:100%;aspect-ratio:auto;min-height:220px}html[data-layout=list] .grid.tiles article>.photo-slot{position:absolute;inset:0}html[data-layout=list] .grid.tiles article>.tile-open .content{max-height:15em;opacity:1}
+@media(max-width:980px){.wrap{padding:0 32px}.intro h1{font-size:40px}.tile-title{font-size:20px}}
+@media(max-width:736px){.nav{padding-top:32px}.brand{font-size:15px;letter-spacing:2px}.nav nav{gap:12px}.intro{padding:38px 0 28px}.intro h1{font-size:34px}.wrap{padding:0 22px}.tile-title{font-size:17px}.tiles article>.tile-open .content{opacity:1;max-height:15em;font-size:12px}.grid.tiles article>.tile-open{padding:16px}#project-detail-dialog{padding:22px}.theme{font-size:12px}.toolbar{margin-bottom:26px}}
+@media(max-width:480px){.grid.tiles article{aspect-ratio:1.2}.tile-title{font-size:22px}.tiles article>.tile-open .content{font-size:14px}.grid.tiles article>.tile-open{padding:26px}.contact{margin-top:44px}}
+@media(prefers-reduced-motion:reduce){.tiles article,.tiles article *{transition:none!important;animation:none!important;transform:none!important}}
+</style></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="wrap"><div class="nav"><a href="#" class="brand">geolmooklee</a><nav aria-label="주 메뉴"><a href="#projects">프로젝트</a><a href="#contact">연락처</a><button class="theme" type="button">다크 모드</button><button type="button" id="open-phantom-menu" class="menu-toggle">메뉴 ☰</button></nav></div></header>
+<main id="main" class="wrap"><section class="intro"><h1>이걸묵</h1><p class="education">부산과학고등학교 졸업 · KAIST 입학</p><p>기계 설계, 로봇 제작, 프로그래밍에 관심이 있습니다.<br>진행한 프로젝트와 실험을 정리했습니다.</p></section><section id="projects" aria-labelledby="projects-title"><div class="section-head"><h2 id="projects-title">프로젝트</h2><p id="count" class="count" role="status" aria-live="polite">전체 24개</p></div><div class="toolbar"><div class="filters" role="group" aria-label="프로젝트 분야"><button class="filter" data-filter="전체" aria-pressed="true">전체</button><button class="filter" data-filter="연구" aria-pressed="false">연구</button><button class="filter" data-filter="로봇" aria-pressed="false">로봇</button><button class="filter" data-filter="소프트웨어" aria-pressed="false">소프트웨어</button><button class="filter" data-filter="메이킹" aria-pressed="false">메이킹</button></div><label><span class="sr-only">프로젝트 검색</span><input id="search" type="search" placeholder="프로젝트 검색"></label></div><div class="grid tiles"><article id="project-0" class="project" data-project="p0" data-category="연구"><div class="photo-slot" data-photo="p0" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">실험·제작</span></div><h3>LHP 무전력 냉각장치</h3><p>모세관 현상과 온도 반응형 하이드로젤을 결합한 LHP 냉각장치.</p><div class="tags"><span>열전달</span><span>LHP</span><span>PNIPAM</span></div><details><summary>자세히 보기</summary><p>구리 스크린 Wick과 물을 작동 유체로 사용한 루프 히트 파이프를 제작했습니다. PNIPAM 하이드로젤 밸브의 유무에 따른 온도 응답을 비교하고, 병렬 증발기와 수평 설치 조건을 탐구했습니다. </p></details></article><article id="project-1" class="project" data-project="p1" data-category="연구"><div class="photo-slot" data-photo="p1" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">실험·제작</span></div><h3>부유식 TENG 파력발전</h3><p>부표의 상하 운동을 회전 운동으로 바꾸는 마찰전기 발전 시스템.</p><div class="tags"><span>TENG</span><span>기구 설계</span><span>에너지</span></div><details><summary>자세히 보기</summary><p>부유식 구조의 상하 운동을 캠과 기어로 변환하고, 마찰전기 발전기(TENG)를 결합하는 구조를 연구했습니다. PTFE·알루미늄 슬라이딩 구조와 캡슐형 구조를 실험하며 정류와 축전의 어려움을 확인했습니다. 산소 공급과 미세플라스틱 처리로의 확장은 후속 응용 아이디어입니다.</p></details></article><article id="project-2" class="project" data-project="p2" data-category="로봇"><div class="photo-slot" data-photo="p2" hidden></div><div class="card-top"><span class="category">로봇</span><span class="state">보행 구현</span></div><h3>Stanford Pupper 사족보행 로봇</h3><p>직접 조립하고 보정한 Stanford Pupper 기반 사족보행 로봇.</p><div class="tags"><span>Raspberry Pi</span><span>서보 제어</span><span>3D 프린팅</span></div><details><summary>자세히 보기</summary><p>Stanford Pupper 기반으로 몸체와 다리를 제작하고 12개 서보를 연결했습니다. 중립 자세와 다리별 오프셋을 보정해 바닥에서 연속 보행을 구현했습니다. 전원 안정성, 자세 균형, 보폭을 조정하고 휴대폰 원격 제어로 확장을 진행했습니다.</p></details></article><article id="project-3" class="project" data-project="p3" data-category="연구"><div class="photo-slot" data-photo="p3" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">데이터 분석</span></div><h3>중력 관측과 너울 판정</h3><p>중력 관측 자료와 파랑 특성 분석으로 탐구한 너울성 파도.</p><div class="tags"><span>CG-5</span><span>FFT</span><span>분류 모델</span></div><details><summary>자세히 보기</summary><p>지오아이시티 프로젝트에서 중력계 관측과 조석 보정을 다뤘습니다. 파랑 모델의 주파수 분석으로 유의파고·평균파고·파주기를 구하고, 이 특성을 활용한 분류 모델과 외부 NDBC 자료를 검토했습니다.</p></details></article><article id="project-4" class="project" data-project="p4" data-category="소프트웨어"><div class="photo-slot" data-photo="p4" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">시스템 제안</span></div><h3>야생동물 로드킬 예방</h3><p>도로 위 야생동물을 감지하고 운전자에게 미리 알리는 시스템.</p><div class="tags"><span>YOLO</span><span>컴퓨터 비전</span><span>교통 안전</span></div><details><summary>자세히 보기</summary><p>파주시 제안 프로젝트로 카메라 기반 야생동물 탐지와 경보 구성을 설계했습니다. AI Hub의 동물 데이터와 YOLOv8을 검토하고 FastAPI·Streamlit 기반 구현을 다뤘습니다. 도로 속도와 반응거리를 고려해 카메라 배치와 경보 시점을 구상했습니다.</p></details></article><article id="project-5" class="project" data-project="p5" data-category="소프트웨어"><div class="photo-slot" data-photo="p5" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">앱 개발</span></div><h3>여울 뮤직</h3><p>검색과 추천, 재생목록 연동을 다루는 Android 음악 앱.</p><div class="tags"><span>Android</span><span>검색 UX</span><span>계정 연동</span></div><details><summary>자세히 보기</summary><p>음악 탐색 경험을 개선하는 Android 앱을 개발했습니다. 추천 목록의 상시 표시, 같은 곡의 중복 노출 개선, 계정 및 재생목록 연동, 연관 검색어 기능을 다뤘습니다.</p></details></article><article id="project-6" class="project" data-project="p6" data-category="로봇"><div class="photo-slot" data-photo="p6" hidden></div><div class="card-top"><span class="category">로봇</span><span class="state">설계·학습 준비</span></div><h3>강화학습 로봇 설계</h3><p>직접 설계한 기구를 시뮬레이션과 강화학습으로 연결하는 탐구.</p><div class="tags"><span>Fusion</span><span>기구 설계</span><span>강화학습</span></div><details><summary>자세히 보기</summary><p>서보와 링크를 배치한 구조를 Fusion에서 설계하고, 시뮬레이션에 사용할 구성요소 분리와 모델 준비를 검토했습니다. 외부 전원을 사용하는 조건으로 설계를 진행했으며, 학습을 위한 모델 구성 단계의 프로젝트입니다.</p></details></article><article id="project-7" class="project" data-project="p7" data-category="메이킹"><div class="photo-slot" data-photo="p7" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">제작·제어</span></div><h3>자동 간식 발사기</h3><p>버튼 한 번으로 각도 조절과 장전, 발사를 이어가는 장치.</p><div class="tags"><span>ESP32</span><span>모터 제어</span><span>자동화</span></div><details><summary>자세히 보기</summary><p>프로파일 프레임과 슬라이더, 힌지 구조로 장치를 구성했습니다. ESP32에서 모터·서보·리드 스위치를 제어하며 각도 조절, 장전, 트리거 동작을 순서대로 수행하도록 설계했습니다.</p></details></article><article id="project-8" class="project" data-project="p8" data-category="연구"><div class="photo-slot" data-photo="p8" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">설계·실험</span></div><h3>세차운동으로 회전관성 측정</h3><p>자이로스코프의 움직임을 물체의 회전관성 측정에 활용.</p><div class="tags"><span>자이로스코프</span><span>회전역학</span><span>CAD</span></div><details><summary>자세히 보기</summary><p>자전각속도와 세차운동의 관계를 이용하면 복잡한 물체의 회전관성도 구할 수 있다는 생각에서 시작했습니다. 자이로스코프 장치를 직접 설계하고 제작해, 배운 물리 개념을 측정 장치로 연결했습니다.</p></details></article><article id="project-9" class="project" data-project="p9" data-category="메이킹"><div class="photo-slot" data-photo="p9" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">시연 구상</span></div><h3>EEG 집중도 시각화</h3><p>집중도 신호를 화면 속 구체의 변화로 표현하는 EEG 데모.</p><div class="tags"><span>EEG</span><span>센서</span><span>시각화</span></div><details><summary>자세히 보기</summary><p>보유한 EEG와 MPU 장비를 활용해 생체 신호를 시각화하는 OpenLab 시연을 구상했습니다. 집중도에 따라 구체의 형태가 변하는 인터랙션을 목표로 했습니다.</p></details></article><article id="project-10" class="project" data-project="p10" data-category="메이킹"><div class="photo-slot" data-photo="p10" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">시연 준비</span></div><h3>오실로스코프 드로잉</h3><p>소리를 화면의 움직임으로 연결하는 오실로스코프 시연.</p><div class="tags"><span>오실로스코프</span><span>신호</span><span>OpenLab</span></div><details><summary>자세히 보기</summary><p>노트북의 오디오 출력을 오실로스코프와 연결하는 시연을 준비했습니다. 전기 신호가 눈에 보이는 형태가 되는 과정을 전달하는 포스터와 데모를 기획했습니다.</p></details></article><article id="project-11" class="project" data-project="p11" data-category="메이킹"><div class="photo-slot" data-photo="p11" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">영상 프로젝트</span></div><h3>기숙사 근접 경보기</h3><p>기숙사 생활을 소재로 제작한 DIY 근접 경보기 소개 영상.</p><div class="tags"><span>센서</span><span>DIY</span><span>영어 UCC</span></div><details><summary>자세히 보기</summary><p>기숙사 생활을 소개하는 영어 UCC에서 DIY 근접 경보기를 주제로 삼았습니다. 짧은 영상에 제작 과정과 사용 맥락을 담고, 영어 자막과 내레이션 구성을 준비했습니다.</p></details></article><article id="project-12" class="project" data-project="p12" data-category="소프트웨어"><div class="photo-slot" data-photo="p12" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">구축·운영</span></div><h3>클라우드 마인크래프트 서버</h3><p>개인 PC를 켜두지 않고 함께 즐길 수 있는 서버 환경.</p><div class="tags"><span>Oracle Cloud</span><span>Linux</span><span>Paper</span></div><details><summary>자세히 보기</summary><p>Ubuntu 클라우드 환경에서 Paper 서버를 구축하고 기존 월드를 이전했습니다. 서버 운영 설정과 월드 관리, 복구 작업을 다루며 지속적으로 접속할 수 있는 환경을 구성했습니다.</p></details></article><article id="project-13" class="project" data-project="p13" data-category="소프트웨어"><div class="photo-slot" data-photo="p13" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">도구 활용</span></div><h3>Geo Sleuth 위치 추정</h3><p>사진의 단서를 이용하는 Geo Sleuth 기반 위치 탐색 실험.</p><div class="tags"><span>Geo Sleuth</span><span>이미지</span><span>위치 추정</span></div><details><summary>자세히 보기</summary><p>Geo Sleuth를 설치·활용해 사진 기반 위치 탐색을 실험했습니다. 입력 사진을 교체하는 사용 흐름과 위치를 추정하는 원리에 관심을 두고 탐구했습니다.</p></details></article><article id="project-14" class="project" data-project="p14" data-category="소프트웨어"><div class="photo-slot" data-photo="p14" hidden></div><div class="card-top"><span class="category">소프트웨어</span><span class="state">모델 실험</span></div><h3>민원 자동 분류</h3><p>짧은 민원 문장을 교통·안전·복지 등의 분야로 분류.</p><div class="tags"><span>Python</span><span>TF-IDF</span><span>자연어 처리</span></div><details><summary>자세히 보기</summary><p>소규모 예시 문장을 기반으로 TF-IDF와 로지스틱 회귀를 활용한 민원 분류를 실험했습니다. 텍스트를 수치 특성으로 바꾸고 범주를 예측하는 흐름을 구현하는 데 초점을 두었습니다.</p></details></article><article id="project-15" class="project" data-project="p15" data-category="메이킹"><div class="photo-slot" data-photo="p15" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">설계 검토</span></div><h3>태블릿 디스플레이 재활용</h3><p>사용하던 디스플레이를 외부 모니터로 바꾸는 방법 탐색.</p><div class="tags"><span>HDMI</span><span>MIPI</span><span>디스플레이</span></div><details><summary>자세히 보기</summary><p>태블릿 패널과 호환되는 컨트롤러를 찾고, HDMI–MIPI 변환 보드와 공개 PCB 설계를 검토했습니다. 부품 호환성과 제작 비용을 비교한 설계 탐색 프로젝트입니다.</p></details></article><article id="project-16" class="project" data-project="p16" data-category="메이킹"><div class="photo-slot" data-photo="p16" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">아이디어·검토</span></div><h3>킥보드 전동화</h3><p>캠퍼스 이동을 위한 탈부착식 후륜 전동화 구상.</p><div class="tags"><span>허브모터</span><span>배터리</span><span>기계 설계</span></div><details><summary>자세히 보기</summary><p>기존 킥보드에 허브모터를 적용하는 방법을 검토했습니다. 배터리, 장착 구조와 금속 가공 비용을 비교하고, 직접 제작과 완제품 구매의 현실성을 함께 살펴봤습니다.</p></details></article><article id="project-17" class="project" data-project="p17" data-category="메이킹"><div class="photo-slot" data-photo="p17" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">아이디어·검토</span></div><h3>대중교통 정보 키링</h3><p>자주 이용하는 버스와 지하철 도착 정보를 작은 화면에.</p><div class="tags"><span>ESP</span><span>OLED</span><span>교통 API</span></div><details><summary>자세히 보기</summary><p>ESP와 OLED를 이용해 자주 가는 동선의 대중교통 도착 정보를 표시하는 키링을 구상했습니다. 지역 교통 API와 휴대폰 핫스팟, iPhone 사용 환경에서의 연결 방법을 검토했습니다.</p></details></article><article id="project-18" class="project" data-project="p18" data-category="메이킹"><div class="photo-slot" data-photo="p18" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">제어 탐구</span></div><h3>3D 프린터 스텝모터 연주</h3><p>프린터 모터의 움직임과 소리를 연결하는 실험.</p><div class="tags"><span>G-code</span><span>스텝모터</span><span>3D 프린터</span></div><details><summary>자세히 보기</summary><p>LUGO 프린터에서 스텝모터 구동음을 활용하는 방법을 탐색했습니다. 모터 움직임을 소리로 바라보며 G-code 기반 제어의 다른 활용 가능성을 살펴봤습니다.</p></details></article><article id="project-19" class="project" data-project="p19" data-category="메이킹"><div class="photo-slot" data-photo="p19" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">실험·멘토링</span></div><h3>전자기 실험 멘토링</h3><p>전자기 장치의 동작을 살펴보고 실험 경험을 나누는 활동.</p><div class="tags"><span>전자기학</span><span>측정</span><span>멘토링</span></div><details><summary>자세히 보기</summary><p>전자기 발사 실험 장치와 관련한 멘토링 자료를 준비했습니다. 회로 소자의 문제를 관찰하고 측정 과정의 중요성을 설명하는 활동을 진행했습니다.</p></details></article><article id="project-20" class="project" data-project="p20" data-category="연구"><div class="photo-slot" data-photo="p20" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">비교 실험</span></div><h3>사과 갈변 조건 비교</h3><p>산도·온도·농도에 따라 달라지는 효소적 갈변 관찰.</p><div class="tags"><span>화학</span><span>효소</span><span>비교 실험</span></div><details><summary>자세히 보기</summary><p>구연산, 높은 온도, 35°C 조건, 희석한 사과즙과 대조군을 구성했습니다. 조건별 갈변의 차이를 비교하며 효소 활성과 산도, 온도의 관계를 탐구했습니다.</p></details></article><article id="project-21" class="project" data-project="p21" data-category="메이킹"><div class="photo-slot" data-photo="p21" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">사진전 활동</span></div><h3>Art Science Inquiry 사진전</h3><p>관찰한 장면을 사진으로 기록하며 연결한 과학과 예술.</p><div class="tags"><span>사진</span><span>관찰</span><span>전시</span></div><details><summary>자세히 보기</summary><p>Art Science Inquiry 사진전 활동을 통해 장면을 관찰하고 기록하는 경험을 쌓았습니다. 제작과 실험뿐 아니라 이미지로 생각을 전달하는 작업에도 관심을 두고 있습니다.</p></details></article><article id="project-22" class="project" data-project="p22" data-category="메이킹"><div class="photo-slot" data-photo="p22" hidden></div><div class="card-top"><span class="category">메이킹</span><span class="state">기록·기사</span></div><h3>Vision BSS · 과학 소통</h3><p>학교 안의 과학과 사람을 이야기로 전하는 영자신문 활동.</p><div class="tags"><span>영자신문</span><span>인터뷰</span><span>Ocean ICT</span></div><details><summary>자세히 보기</summary><p>영자신문부 Vision BSS에서 Ocean ICT Festival 기사와 사감 인터뷰 등을 다뤘습니다. 활동과 사람의 이야기를 독자에게 전달하는 글을 작성했습니다.</p></details></article><article id="project-23" class="project" data-project="p23" data-category="연구"><div class="photo-slot" data-photo="p23" hidden></div><div class="card-top"><span class="category">연구</span><span class="state">탐구 활동</span></div><h3>야생식물 관찰과 종자</h3><p>학교 주변 식물을 관찰하고 종자 보전의 의미를 탐색.</p><div class="tags"><span>생태</span><span>사진 기록</span><span>종자 보전</span></div><details><summary>자세히 보기</summary><p>학교 주변 야생식물의 특징을 사진과 관찰로 기록했습니다. 식물의 이름과 생태적 특징, 채종과 시드볼트 종자 기탁의 의미를 탐구했습니다.</p></details></article></div><p class="empty" hidden>검색 결과가 없습니다.</p></section><section class="contact" id="contact"><h2>연락처</h2><a href="mailto:turtlemoogi@gmail.com">turtlemoogi@gmail.com</a></section></main><footer class="wrap"><div class="footer-inner"><span>geolmooklee</span><span class="template-credit">Design adapted from <a href="https://html5up.net/phantom">Phantom · HTML5 UP</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span><button id="open-admin" class="text-button only-js">관리</button></div></footer>
+<dialog id="project-detail-dialog" aria-labelledby="project-detail-title"><div class="dialog-head"><h2 id="project-detail-title">프로젝트</h2><button type="button" id="close-project-detail">닫기</button></div><div id="project-detail-content"></div></dialog><dialog id="phantom-menu" aria-labelledby="phantom-menu-title"><div class="dialog-head"><h2 id="phantom-menu-title">메뉴</h2><button type="button" id="close-phantom-menu">닫기</button></div><a href="#main">소개</a><a href="#projects">프로젝트</a><a href="#contact">연락처</a><button type="button" id="menu-edit">사이트 편집</button></dialog><dialog id="admin-dialog" aria-labelledby="admin-title"><div class="dialog-head"><h2 id="admin-title">사이트 편집</h2><button id="close-admin" aria-label="관리 창 닫기">닫기</button></div><p class="note">글과 사진, 영상, 3D 모델을 수정합니다. 편집에는 AI를 사용하지 않습니다. 사진이 없는 프로젝트에는 빈 이미지 영역이 표시되지 않습니다.</p>
 <form id="connect-form"><fieldset id="connect-fields"><div class="two-col"><label>GitHub 사용자명<input id="owner" value="turtlemoogi-cpu" autocomplete="off" required></label><label>저장소 이름<input id="repo" value="turtlemoogi-cpu.github.io" autocomplete="off" required></label></div><div class="two-col"><label>브랜치<input id="branch" placeholder="비워두면 기본 브랜치" autocomplete="off"></label><label>HTML 파일 경로<input id="filepath" value="index.html" autocomplete="off" required></label></div><label>GitHub 접근 토큰<input id="token" type="password" placeholder="Fine-grained personal access token" autocomplete="off" spellcheck="false" required></label><button type="submit" class="primary">GitHub 연결</button></fieldset></form>
 <details class="connection-help" id="connection-help"><summary>처음 연결하는 방법</summary><ol><li>이 HTML 파일을 GitHub Pages 저장소에 먼저 올립니다.</li><li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub 토큰 생성</a>에서 사용할 저장소만 선택합니다.</li><li>Repository permissions의 <strong>Contents</strong>를 <strong>Read and write</strong>로 설정하고 만료일을 지정합니다.</li><li>생성한 토큰을 위 입력란에 붙여넣고 연결합니다. GitHub 비밀번호를 입력하는 곳이 아닙니다.</li></ol><p class="note">토큰은 이 탭의 메모리에서만 사용하며, HTML이나 브라우저 저장소에 저장하지 않습니다. 연결 해제 또는 새로고침하면 다시 입력해야 합니다. Pages 게시 브랜치·경로와 위 설정이 일치해야 합니다.</p></details>
 <div id="connected" hidden><p id="session-label" class="session"></p><button id="disconnect">연결 해제</button></div>
@@ -100,7 +332,7 @@ function renderPhotos() {
     slot.replaceChildren(); slot.hidden = !data;
     if (data) { const image = document.createElement('img'); image.src = data; image.alt = card.querySelector('h3').textContent + ' 사진'; image.loading = 'lazy'; slot.append(image); }
   });
-  preview(); syncControls();
+  preview(); syncControls(); decorateTiles();
 }
 function preview() {
   const data = photos[$('photo-project').value];
@@ -110,7 +342,7 @@ function preview() {
 }
 function serialize() {
   const doc = new DOMParser().parseFromString(source, 'text/html');
-  doc.documentElement.style.setProperty('--accent',document.documentElement.style.getPropertyValue('--accent')||'#d95050');
+  doc.documentElement.style.setProperty('--accent',document.documentElement.style.getPropertyValue('--accent')||'#f2849e');
   doc.documentElement.dataset.layout=document.documentElement.dataset.layout||'cards';
   doc.querySelectorAll('#model-library').forEach(n=>n.remove());
   doc.querySelector('.grid').replaceChildren(...projectCards.map(c => {const n=c.cloneNode(true);n.hidden=false;n.querySelector('[data-photo]').replaceChildren();n.querySelector('[data-photo]').hidden=true;n.querySelectorAll('details').forEach(d=>d.open=false);return n}));
@@ -242,12 +474,12 @@ renderPhotos();
 const panel=document.createElement('section');panel.className='editor-panel';
 panel.innerHTML=`<h3>내용 편집</h3><label>이름<input id="edit-name" maxlength="80"></label><label>학력<input id="edit-education" maxlength="200"></label><label>소개<textarea id="edit-intro" rows="3" maxlength="2000"></textarea></label><button id="save-profile">소개 적용</button><hr><p class="notice">위에서 편집할 프로젝트를 선택하세요.</p><label>제목<input id="edit-title" maxlength="150"></label><label>분류<select id="edit-category"><option>연구</option><option>로봇</option><option>소프트웨어</option><option>메이킹</option></select></label><label>진행 상태<input id="edit-stage" maxlength="80"></label><label>한 줄 설명<textarea id="edit-summary" rows="2" maxlength="1000"></textarea></label><label>상세 내용<textarea id="edit-body" rows="7" maxlength="20000"></textarea></label><label>태그 (쉼표로 구분)<input id="edit-tags" maxlength="300"></label><label>등장 효과<select id="edit-motion"><option value="none">없음</option><option value="fade">서서히 나타나기</option><option value="slide">아래에서 올라오기</option></select></label><div class="editor-row"><button id="apply-content">내용 적용</button><button id="new-project">프로젝트 추가</button><button id="up-project">위로</button><button id="down-project">아래로</button><button id="delete-project">프로젝트 삭제</button><button id="undo-project" disabled>삭제 취소</button></div><h3>사진 · 영상 · 3D 모델</h3><label>파일 추가<input id="add-media" type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,.glb"></label><p class="notice">사진은 압축됩니다. 영상·GLB는 파일당 최대 8MB, 전체 HTML은 최대 30MB입니다. 모델은 텍스처를 포함한 GLB로 내보내세요.</p><div id="media-list"></div><p class="notice">변경사항은 ‘적용’ 후에도 이 탭에만 남아 있습니다. ‘사이트에 저장’을 누르거나 HTML을 내려받으세요. 저장한 내용과 파일은 공개됩니다.</p>`;
 $('photo-project').closest('label').after(panel);
-const appearance=document.createElement('section');appearance.className='editor-panel';appearance.innerHTML='<h3>디자인 설정</h3><p class="notice">Editorial 템플릿 · 글과 파일은 아래에서 수정합니다.</p><label>강조색<input id="edit-accent" type="color"></label><label>프로젝트 배치<select id="edit-layout"><option value="cards">두 열 카드</option><option value="list">한 열 목록</option></select></label><button id="apply-design">디자인 적용</button>';
-panel.before(appearance);$('edit-accent').value=document.documentElement.style.getPropertyValue('--accent')||'#d95050';$('edit-layout').value=document.documentElement.dataset.layout||'cards';$('apply-design').onclick=()=>{document.documentElement.style.setProperty('--accent',$('edit-accent').value);document.documentElement.dataset.layout=$('edit-layout').value;changed()};
+const appearance=document.createElement('section');appearance.className='editor-panel';appearance.innerHTML='<h3>디자인 설정</h3><p class="notice">Phantom 템플릿 · 글과 파일은 아래에서 수정합니다.</p><label>강조색<input id="edit-accent" type="color"></label><label>프로젝트 배치<select id="edit-layout"><option value="cards">Phantom 격자</option><option value="list">한 열 목록</option></select></label><button id="apply-design">디자인 적용</button>';
+panel.before(appearance);$('edit-accent').value=document.documentElement.style.getPropertyValue('--accent')||'#f2849e';$('edit-layout').value=document.documentElement.dataset.layout||'cards';$('apply-design').onclick=()=>{document.documentElement.style.setProperty('--accent',$('edit-accent').value);document.documentElement.dataset.layout=$('edit-layout').value;changed()};
 
 let removed=null;
 const selected=()=>projectCards.find(c=>c.dataset.project===$('photo-project').value);
-function refreshCards(){projectCards=[...document.querySelectorAll('[data-project]')];projectIds=projectCards.map(c=>c.dataset.project);const value=$('photo-project').value;$('photo-project').replaceChildren(...projectCards.map(c=>{const o=document.createElement('option');o.value=c.dataset.project;o.textContent=c.querySelector('h3').textContent;return o}));if(projectIds.includes(value))$('photo-project').value=value;filter();}
+function refreshCards(){projectCards=[...document.querySelectorAll('[data-project]')];projectIds=projectCards.map(c=>c.dataset.project);const value=$('photo-project').value;$('photo-project').replaceChildren(...projectCards.map(c=>{const o=document.createElement('option');o.value=c.dataset.project;o.textContent=c.querySelector('h3').textContent;return o}));if(projectIds.includes(value))$('photo-project').value=value;filter();decorateTiles();}
 function changed(){edited=true;refreshCards();syncControls();status('적용했습니다. 사이트에 저장하기 전까지는 방문자에게 보이지 않습니다.');}
 function loadFields(){const c=selected();for(const id of ['edit-title','edit-stage','edit-summary','edit-body','edit-tags'])$(id).value='';if(!c)return;$('edit-title').value=c.querySelector('h3').textContent;$('edit-category').value=c.dataset.category;$('edit-stage').value=c.querySelector('.card-top').lastElementChild.textContent;$('edit-summary').value=c.querySelector('p').textContent;$('edit-body').value=[...c.querySelectorAll('details p')].map(n=>n.textContent).join('\n\n');$('edit-tags').value=[...c.querySelectorAll('.tags span')].map(n=>n.textContent).join(', ');$('edit-motion').value=c.dataset.motion||'none';mediaList();}
 function mediaList(){const c=selected();$('media-list').replaceChildren();if(!c)return;[...c.querySelectorAll('.project-media figure')].forEach((fig,i)=>{const row=document.createElement('div');row.className='editor-row';const cap=fig.querySelector('figcaption');const input=document.createElement('input');input.value=cap.textContent;input.placeholder='설명';input.setAttribute('aria-label',`${i+1}번 파일 설명`);input.onchange=()=>{cap.textContent=input.value;changed()};row.append(document.createTextNode(`${i+1}. ${fig.dataset.kind} `),input);for(const [label,fn] of [['위로',()=>{if(fig.previousElementSibling)fig.previousElementSibling.before(fig)}],['아래로',()=>{if(fig.nextElementSibling)fig.nextElementSibling.after(fig)}],['제거',()=>fig.remove()]]){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{fn();changed();mediaList()};row.append(b)}$('media-list').append(row)});}
@@ -263,6 +495,15 @@ $('add-media').onchange=async()=>{const file=$('add-media').files[0],c=selected(
 function bytes64(bytes){let b='';for(let i=0;i<bytes.length;i+=16384)b+=String.fromCharCode(...bytes.subarray(i,i+16384));return btoa(b)}
 $('photo-project').addEventListener('change',loadFields);loadFields();
 if(document.querySelector('model-viewer'))modelLibrary();
+function decorateTiles(){
+ projectCards.forEach((c,i)=>{for(let n=1;n<=6;n++)c.classList.remove('style'+n);c.classList.add('style'+(i%6+1));const slot=c.querySelector('[data-photo]');slot.hidden=false;let b=c.querySelector('.tile-open');if(!b){b=document.createElement('button');b.type='button';b.className='tile-open';c.append(b)}const title=c.querySelector('h3').textContent;b.setAttribute('aria-label',title+' 자세히 보기');const h=document.createElement('span');h.className='tile-title';h.textContent=title;const summary=document.createElement('span');summary.className='content';summary.textContent=c.querySelector('p').textContent;b.replaceChildren(h,summary)})
+}
+const detailDialog=document.getElementById('project-detail-dialog');
+document.querySelector('.grid').addEventListener('click',event=>{const button=event.target.closest('.tile-open');if(!button)return;const card=button.closest('[data-project]'),clone=card.cloneNode(true);clone.removeAttribute('id');clone.removeAttribute('data-project');clone.removeAttribute('hidden');clone.className='project-detail';clone.querySelector('.tile-open')?.remove();clone.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));clone.querySelectorAll('details').forEach(n=>n.open=true);const image=clone.querySelector('[data-photo]');image.hidden=!image.querySelector('img');$('project-detail-content').replaceChildren(clone);$('project-detail-title').textContent=card.querySelector('h3').textContent;detailDialog.showModal()});
+$('close-project-detail').onclick=()=>detailDialog.close();detailDialog.addEventListener('close',()=>{$('project-detail-content').querySelectorAll('video').forEach(v=>v.pause());$('project-detail-content').replaceChildren()});
+const phantomMenu=$('phantom-menu');$('open-phantom-menu').onclick=()=>phantomMenu.showModal();$('close-phantom-menu').onclick=()=>phantomMenu.close();phantomMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>phantomMenu.close()));$('menu-edit').onclick=()=>{phantomMenu.close();dialog.showModal()};
+decorateTiles();
+
 
 })();
 
